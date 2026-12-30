@@ -1,0 +1,7 @@
+# 运行与测试依赖（langgraph 负责状态图，langchain-community + dashscope 接入通义千问，python-dotenv 读取 .env）
+langgraph>=0.6,<2.0
+langchain-core>=0.3,<2.0
+langchain-community>=0.3.20,<1.0
+dashscope>=1.20
+python-dotenv>=1.0
+pytest>=8.0
